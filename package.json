@@ -1,0 +1,22 @@
+{
+  "name": "raiden-md",
+  "version": "19.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jogos, desafios e RPG de pontos",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/tempestade-bootstrap.js",
+    "check": "node --check src/tempestade-audio.js && node --check src/tempestade-banners.js && node --check src/tempestade-bootstrap.js && node --check src/tempestade-brand.js && node --check src/tempestade-build.js && node --check src/tempestade-commands.js && node --check src/tempestade-connection.js && node --check src/tempestade-core.js && node --check src/tempestade-database.js && node --check src/tempestade-dispatch.js && node --check src/tempestade-doctor.js && node --check src/tempestade-extended.js && node --check src/tempestade-extras.js && node --check src/tempestade-features.js && node --check src/tempestade-identity.js && node --check src/tempestade-linkfilter.js && node --check src/tempestade-login.js && node --check src/tempestade-media.js && node --check src/tempestade-native.js && node --check src/tempestade-technology.js && node --check src/tempestade-utilities.js && node --check src/tempestade-group-events.js && node --check src/tempestade-administration.js && node --check src/tempestade-independent.js && node --check src/tempestade-expansion.js && node --check src/tempestade-permissions.js && node --check src/tempestade-terminal.js && node --check src/tempestade-profiles.js",
+    "doctor": "node src/tempestade-doctor.js",
+    "build": "node src/tempestade-build.js"
+  },
+  "dependencies": {
+    "baileys": "7.0.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "0.12.0",
+    "mysql2": "^3.14.0"
+  }
+}
